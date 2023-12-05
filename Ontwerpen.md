@@ -15,3 +15,8 @@
 Dit is de schets met alle schermen en alle mogelijke outputs, alles is clickable er is geen gescrol nodig, naast bij de uitleg scherm waarbij je gewoon naar beneden moet scrollen voor de overige stakeholders. Ik moet ze alleen nog nummeren
 
 ![image](https://github.com/KaanKalmi/fix-the-flow-wireflow/assets/144000125/cff8cdca-daf3-4387-aebb-d5bff3fd9a6e)
+
+Hier heb ik de nummering en benaming erbij gezet
+
+![image](https://github.com/KaanKalmi/fix-the-flow-wireflow/assets/144000125/68a81740-7c27-455c-a399-9ff6b31b1cfc)
+
