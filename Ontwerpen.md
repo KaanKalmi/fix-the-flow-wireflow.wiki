@@ -8,3 +8,10 @@
 ### Schets
 
 ![image](https://github.com/KaanKalmi/fix-the-flow-wireflow/assets/144000125/479d75c6-2a3c-48af-baa5-ba4de97cdcb5)
+
+
+### Wireflow
+
+Dit is de schets met alle schermen en alle mogelijke outputs, alles is clickable er is geen gescrol nodig, naast bij de uitleg scherm waarbij je gewoon naar beneden moet scrollen voor de overige stakeholders. Ik moet ze alleen nog nummeren
+
+![image](https://github.com/KaanKalmi/fix-the-flow-wireflow/assets/144000125/cff8cdca-daf3-4387-aebb-d5bff3fd9a6e)
