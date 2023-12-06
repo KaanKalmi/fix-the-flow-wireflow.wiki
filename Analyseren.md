@@ -9,3 +9,7 @@ De gebruiker van de applicatie is een bedrijfseigenaar die zijn/haar bedrijf han
 ### User story
 
 Als nieuwe gebruiker wil ik weten waar de tool over gaat voordat ik de tool gebruik
+
+### Na het ontvangen feedback kreeg ik de volgende idee:
+
+Maak kaartjes op elkaar waarbij je per beantwoordde vraag het kaart als het ware uit het scherm gooit.
