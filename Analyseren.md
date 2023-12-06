@@ -8,4 +8,4 @@ De gebruiker van de applicatie is een bedrijfseigenaar die zijn/haar bedrijf han
 
 ### User story
 
-als gebruiker wil ik kunnen klikken op mijn stakeholders om ze in meer details weer te geven
+Als nieuwe gebruiker wil ik weten waar de tool over gaat voordat ik de tool gebruik
