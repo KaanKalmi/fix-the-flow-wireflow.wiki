@@ -20,3 +20,6 @@ Hier heb ik de nummering en benaming erbij gezet
 
 ![image](https://github.com/KaanKalmi/fix-the-flow-wireflow/assets/144000125/68a81740-7c27-455c-a399-9ff6b31b1cfc)
 
+Dit is de nieuwe wireflow met de juiste user story er boven op.
+
+![image](https://github.com/KaanKalmi/fix-the-flow-wireflow/assets/144000125/cae42f5a-2081-4cf0-af76-f12ee7b50c33)
